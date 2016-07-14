@@ -1,0 +1,1 @@
+Before creating a new application you should at least create a new Editor. If you didn't went trough this step I suggest you go to [this tutorial](https://github.com/handrianj/Corrie/wiki/New-Editor)
