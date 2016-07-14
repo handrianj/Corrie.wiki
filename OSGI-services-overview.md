@@ -22,7 +22,7 @@ An IDAOProvider is a class that is used to provide the DAO class for each busine
 
 Extensions provided : NONE
 
-#The Editor pilot service
+#The Editor pilot service (IEditorPilotService)
 Plugin : **com.handrianj.corrie.editorPilotService**
 
 Role : The Editor pilot service is in charge of doing editors operations (close, open, hide....). If you want to open an editor from a view or another editor, the use of the editor pilot service is recommended to avoid any dependency cycle.
@@ -30,7 +30,7 @@ Role : The Editor pilot service is in charge of doing editors operations (close,
 Extensions provided : NONE
 
 
-#The Language manager
+#The Language manager (ILanguageManagerService)
 Plugin name : **com.handrianj.corrie.languageManager**
 
 Role : The language manager service is in charge of reading the language files and store them. Whenever you need a text you should use the language manager to retrieve this text. It will make sure the text will be retrieved in the right language. This package use classes called LanguageDataProvider to retrieve text files.
