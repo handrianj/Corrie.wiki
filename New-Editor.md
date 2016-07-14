@@ -1,4 +1,4 @@
-# Creating a new editor
+# 
 
 ## Create a new plugin
 I strongly recommend you to use one plug-in for one editor. It will be easy to debug. For this demo we will create a plugin called _org.handrianj.demo_
@@ -98,13 +98,13 @@ I'll call it DemoEditorInput.
 
 	@Override
 	public String getName() {
-		// TODO Auto-generated method stub
+		// TODO Return the input name
 		return null;
 	}
 
 	@Override
 	public String getToolTipText() {
-		// TODO Auto-generated method stub
+		// TODO Return the tooltiptext displayed in the tab
 		return null;
 	}
 
