@@ -39,6 +39,9 @@ Corrie also heavily uses OSGI services in order to regroup some datas or make so
 
 ###Step by steps tutorials
 [[New Application]]
+
 [[New Editor]]
+
 [[New View]]
+
 [[Languages]]
