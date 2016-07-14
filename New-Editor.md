@@ -60,3 +60,11 @@ Now override the method `createPartControl(Composite parent)` in your new class
 		// TODO Auto-generated method stub
 		super.createPartControl(parent);
 	}
+
+Implement the `init(IEditorSite site, IEditorInput input)` method : 
+
+	@Override
+	public void init(IEditorSite site, IEditorInput input) throws PartInitException {
+		setSite(site);
+		setInput(input);
+	}
