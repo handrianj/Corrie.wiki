@@ -32,3 +32,5 @@ For now CORRIE has basic features :
 * Files downloads
 * Built-in database table editor
 * Built-in user manager
+
+Corrie also heavily uses OSGI services in order to regroup some datas or make some operations easier.
