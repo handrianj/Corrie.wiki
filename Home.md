@@ -34,3 +34,4 @@ For now CORRIE has basic features :
 * Built-in user manager
 
 Corrie also heavily uses OSGI services in order to regroup some datas or make some operations easier.
+[[OSGI services overview]]
