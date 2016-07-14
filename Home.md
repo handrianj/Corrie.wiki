@@ -35,3 +35,10 @@ For now CORRIE has basic features :
 
 Corrie also heavily uses OSGI services in order to regroup some datas or make some operations easier.
 [[OSGI services overview]]
+
+
+###Step by steps tutorials
+[[New Application]]
+[[New Editor]]
+[[New View]]
+[[Languages]]
