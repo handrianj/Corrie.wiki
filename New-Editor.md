@@ -53,4 +53,10 @@ For the demonstration, I will use Object as the type used by the DemoEditor. You
     }
 
 
-Now override the method 'createPartControl(Composite parent)' it 
+Now override the method `createPartControl(Composite parent)` in your new class 
+
+     @Override
+    public void createPartControl(Composite parent) {
+		// TODO Auto-generated method stub
+		super.createPartControl(parent);
+	}
