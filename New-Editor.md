@@ -57,7 +57,7 @@ Now override the method `createPartControl(Composite parent)` in your new class
 
      @Override
     public void createPartControl(Composite parent) {
-		// TODO Auto-generated method stub
+		// TODO Implement the UI code here
 		super.createPartControl(parent);
 	}
 
@@ -85,3 +85,27 @@ I work in a dealership, I need an editor to see all the wheels owned by a custom
 * If I have a customer, I get all the cars owned by this customer and get all the wheels from the car and I will use
 * If I just have a car, I just get the 4 cars and I create the input with it
 
+
+### Creating the input
+The input is very easy to handle since you just have to create a class that will extends AbstractCorrieEditorInput
+I'll call it DemoEditorInput.
+
+    package org.handrianj.demo;
+
+    import org.handrianj.corrie.editors.util.editors.AbstractCorrieEditorInput;
+
+    public class DemoEditorInput extends AbstractCorrieEditorInput<Object>{
+
+	@Override
+	public String getName() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public String getToolTipText() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+     }
