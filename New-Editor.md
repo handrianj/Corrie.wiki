@@ -18,7 +18,7 @@ WARNING : AbstractCorrieEditor is a generic class, you must specify which kind o
 
 For the demonstration, I will use Object as the type used by the DemoEditor. You should obtain the following result.
 
-package org.handrianj.demo;
+     package org.handrianj.demo;
 
      import org.eclipse.ui.IEditorInput;
      import org.eclipse.ui.IEditorSite;
@@ -51,3 +51,6 @@ package org.handrianj.demo;
 		
 	}
     }
+
+
+Now override the method 'createPartControl(Composite parent)' it 
