@@ -20,8 +20,8 @@ For the demonstration, I will use Object as the type used by the DemoEditor. You
 
 package org.handrianj.demo;
 
-    import org.eclipse.ui.IEditorInput;
-      import org.eclipse.ui.IEditorSite;
+     import org.eclipse.ui.IEditorInput;
+     import org.eclipse.ui.IEditorSite;
      import org.eclipse.ui.PartInitException;
      import org.handrianj.corrie.editors.util.editors.AbstractCorrieEditor;
 
@@ -50,5 +50,4 @@ package org.handrianj.demo;
 		// TODO Auto-generated method stub
 		
 	}
-
     }
