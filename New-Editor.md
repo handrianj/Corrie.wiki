@@ -130,3 +130,13 @@ Create a class that will implement IEditorInputFactory, create your input object
 	}
 
     }
+
+###Extension point
+When you are done with the factory you will have to declare the extension points.
+
+First declare the extension point for the editor (check for the Lars Vogel tutorial)
+Then you can declare the extension point for org.handrianj.corrie.editors.util.input 
+
+
+
+![](https://github.com/handrianj/Corrie-wiki/blob/master/pics/NewEditor/ExtensionPoint.PNG)
