@@ -138,5 +138,13 @@ First declare the extension point for the editor (check for the Lars Vogel tutor
 Then you can declare the extension point for org.handrianj.corrie.editors.util.input 
 
 
-
 ![](https://github.com/handrianj/Corrie-wiki/blob/master/pics/NewEditor/ExtensionPoint.PNG)
+
+
+###Declare a menu Item for the Navigator (Optional)
+
+To Create a menu item in the navigator, just declare a new extension for the _org.handrianj.corrie.overview.menuItem_ extension point. 
+
+The new extension have the editorID as well as an odrder attribute(optional). If no order is specified, the item will be put randomly (AFTER the items with specified orders)
+
+![](https://github.com/handrianj/Corrie-wiki/blob/master/pics/NewEditor/ExtensionPoint2.PNG)
