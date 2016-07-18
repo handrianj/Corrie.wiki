@@ -1,4 +1,8 @@
-###Implementing the view
+#Creating New plugin
+
+Creating a new plugin has already been explained [here](New-Editor#create-a-new-plugin)
+
+#Implementing the view
 
 Your new view should extends **ViewPart **(as any view would do) but also implements **ICorrieView**. I will call my class DemoView and this is my result.
 
