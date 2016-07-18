@@ -45,6 +45,10 @@ For now CORRIE has basic features :
 * Multi-language management.
 * Excel read/write thanks to the POI library
 * Files downloads
+* Built in user session management
+* Constants management (to avoid overloading the database)
+* Basic menu layout
+* Built-in resource management (Pictures, colors...)
 * Built-in database table editor
 * Built-in user manager
 
