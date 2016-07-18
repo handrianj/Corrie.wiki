@@ -1,7 +1,7 @@
 # Corrie framework wiki
 
-== Introduction
-===Prerequisite 
+##Introduction
+###Prerequisite 
 This framework requires a basic understanding of Java and Eclipse RCP 3.1 .
 
 ### What will you find here ?
