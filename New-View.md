@@ -1,5 +1,9 @@
 #Content
-1. 
+1. [Creating New plugin](#creating-new-plugin)
+
+2. [Implementing the view](#implementing-the-view)
+
+3. [Declaring the extensions](#declaring-the-extensions)
 
 #Creating New plugin
 
@@ -65,3 +69,4 @@ Finally, add a View Element to the perspectiveExtension element to define the vi
 
 
 ![](https://github.com/handrianj/Corrie-wiki/blob/master/pics/NewView/extensionV3.PNG?raw=true)
+
