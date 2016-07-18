@@ -7,7 +7,7 @@ Role : The application manager service is used to store the Application Configur
 
 Extensions provided: NONE
 
-#The Constant Service (IConstantService)
+#The Constant Service (IConstantService) - Optional
 Plugin : **com.handrianj.corrie.dblink**
 
 Role : In order to reduce the number of database calls, we use the constant service to store every regular values (Countries, Provinces, Cities, Age range...). Please note that **for now** the constant service does not update regularly and a reboot of the application is necessary to update the datas.
