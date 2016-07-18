@@ -8,11 +8,11 @@
 
   1. [Creating the input](#creating-the-input)
 
-  2.[Creating the Factory](#creating-the-factory)
+  2. [Creating the Factory](#creating-the-factory)
 
-  3.[Extension point](#extension-point)
+  3. [Extension point](#extension-point)
 
-  4.[Declare a menu Item for the Navigator (Optional)](#declare-a-menu-item-for-the-navigator-optional)
+  4. [Declare a menu Item for the Navigator (Optional)](#declare-a-menu-item-for-the-navigator-optional)
 
 
 # Create a new plugin
