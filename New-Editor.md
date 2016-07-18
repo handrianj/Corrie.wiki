@@ -1,3 +1,20 @@
+#Content
+
+1. [Create a new plugin](#create-a-new-plugin)
+
+2. [Create the editor](#create-the-editor)
+
+3. [Creating the inputs and the factories](#creating-the-inputs-and-the-factories)
+
+  1. [Creating the input](#creating-the-input)
+
+  2.[Creating the Factory](#creating-the-factory)
+
+  3.[Extension point](#extension-point)
+
+  4.[Declare a menu Item for the Navigator (Optional)](#declare-a-menu-item-for-the-navigator-optional)
+
+
 # Create a new plugin
 I strongly recommend you to use one plug-in for one editor. It will be easy to debug. For this demo we will create a plugin called _org.handrianj.demo_
 
