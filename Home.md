@@ -66,4 +66,4 @@ As said before, all these tutorials assume that you have a basic understanding o
 
 [[New View]]
 
-[[Languages]]
+[[Languages management]]
