@@ -55,10 +55,10 @@ Corrie also heavily uses OSGI services in order to regroup some datas or make so
 
 As said before, all these tutorials assume that you have a basic understanding of Eclipse RCP concepts (plugin creation, extension point declaration and) and Java programming.
 
-[[New Application]]
-
 [[New Editor]]
 
 [[New View]]
 
 [[Languages management]]
+
+[[New Application]]
