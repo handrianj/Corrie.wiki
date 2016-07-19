@@ -50,6 +50,12 @@ You can directly extends the class AbstractLanguageDataProvider to avoid recodin
 	
 	}
 
+After doing that, you should declare the extension for **org.handrianj.corrie.languagemanager.langProvider** and declare your lang file
+
+
+
+
+
 #Use the Language File in your class
 Usually to setup a text on a SWT widget you d it the following way
 
