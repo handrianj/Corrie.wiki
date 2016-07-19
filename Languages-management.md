@@ -14,7 +14,7 @@ Here are the main points :
 #Create a new language
 To create a new language, go to your main plugin declare a new extension for **org.handrianj.corrie.languagemanager.languages** 
 
-
+![](https://github.com/handrianj/Corrie-wiki/blob/master/pics/Language/ExtensionPoint.PNG)
 
 Be careful, the langID attribute should be an integer.
 
@@ -53,7 +53,7 @@ You can directly extends the class AbstractLanguageDataProvider to avoid recodin
 After doing that, you should declare the extension for **org.handrianj.corrie.languagemanager.langProvider** and declare your lang file
 
 
-
+![](https://github.com/handrianj/Corrie-wiki/blob/master/pics/Language/extensionPointProvider.PNG)
 
 
 #Use the Language File in your class
