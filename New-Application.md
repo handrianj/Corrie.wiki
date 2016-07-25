@@ -25,6 +25,7 @@ Then you need to implement a **IDBSessionService**. This service is in charge to
 ## IConstantService (Optional)
 Implement the IConstantService. 
 
+
 # Declare the services into your plugin
 Open the activator of your plugin and just register your services manually in it
 
@@ -45,3 +46,17 @@ Open the activator of your plugin and just register your services manually in it
 		// Declaring IConstantService (OPTIONAL)
 		context.registerService(IConstantService.class, new ConstantServiceDemo(), null);
 	}
+
+
+# Default launch
+Open the manifest of your main editor plugin and add an extension for _org.handrianj.corrie.main.defaultLaunch_ add a new DefaultEditor item.
+
+# Launch/Debug configuration
+You can now launch/debug your application. Open the Eclipse Debug configuration. Then go to RAP Application right click and select "New"
+
+![](https://github.com/handrianj/Corrie-wiki/blob/master/pics/Run/run2.PNG)
+
+Then click on the "Bundles" tab, select every corrie plugins as well as your demo plugin. Check that nothing is missing by clicking "Add required blundes" and click on debug
+
+
+![](https://github.com/handrianj/Corrie-wiki/blob/master/pics/Run/run3.PNG)
