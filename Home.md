@@ -64,4 +64,4 @@ As said before, all these tutorials assume that you have a basic understanding o
 [[New Application]]
 
 ##Demonstration
-[Corrie demonstration](https://github.com/handrianj/Corrie-demo)
+[Corrie demonstration project](https://github.com/handrianj/Corrie-demo)
